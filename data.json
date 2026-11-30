@@ -8713,6 +8713,18 @@
       "fetchedAt": "2026-10-31 10:26 JST"
     },
     {
+      "id": "p66qmwsdmo",
+      "date": "2023-02-28",
+      "category": "OTHER",
+      "title": "高野洸の画像・写真一覧 - クランクイン！",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xNkQ3MnZLNVRIV2EwUk9hRG9GSG1pdGprRWlkdnVOeUNoclNpUUlEeC1zYUt2d0lfLWllN3VxVlBxZVNjanRZWTBZTE51V1dicFFtdjVxWG9tLUlN?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2023-02-28_高野洸の画像・写真一覧 - クランクイン！",
+      "fetchedAt": "2026-11-30 12:13 JST"
+    },
+    {
       "id": "j9pz4k014w",
       "date": "2023-02-20",
       "category": "STAGE",
@@ -10657,17 +10669,17 @@
       "fetchedAt": "2026-07-12 07:52 JST"
     }
   ],
-  "lastUpdated": "2026-11-29 11:53 JST",
+  "lastUpdated": "2026-11-30 12:13 JST",
   "source": "multi-source",
-  "totalCount": 888,
-  "newCount": 5,
+  "totalCount": 889,
+  "newCount": 1,
   "sourceCounts": {
     "公式サイト": 0,
     "Twitter(RSSHub)": 0,
     "Twitter(Nitter)": 0,
     "音楽ナタリー": 0,
     "ステージナタリー": 0,
-    "Google ニュース": 5,
+    "Google ニュース": 1,
     "PR TIMES": 0,
     "e+": 0,
     "ぴあ": 0,
