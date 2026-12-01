@@ -49,6 +49,18 @@
       "fetchedAt": "2026-11-29 11:53 JST"
     },
     {
+      "id": "celndbgs5q",
+      "date": "2026-11-26",
+      "category": "MAGAZINE",
+      "title": "（画像）平井美葉(BEYOOOOONDS)×高野洸が、がんばりすぎる人々へ送るドラマ「がんばって、がんばらない」 - J:magazine!",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FNl9FWENJM1pETVJuVzRsbkROYXFka0IxT3N1dld3SV9pc1JhUUhzSlN0RzZLRE1aX0ozN0FGM2xzLU1CRkxhN1FEUFNxZS14YmptM0FPY20xa1NEN2F4aVRfeVEtN0tlYmZNZTB6b0tWX0hWTUpwTGZR?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-11-26_（画像）平井美葉(BEYOOOOONDS)×高野洸が、がんば",
+      "fetchedAt": "2026-12-01 19:27 JST"
+    },
+    {
       "id": "ah9m7dz290",
       "date": "2026-11-25",
       "category": "OTHER",
@@ -191,6 +203,18 @@
       "source": "fetched",
       "externalId": "2026-11-17_【高野洸】ミュージカル『ジョン＆ジェン』歌の深みと親子の愛を",
       "fetchedAt": "2026-11-28 12:46 JST"
+    },
+    {
+      "id": "t63700bzbw",
+      "date": "2026-11-16",
+      "category": "STAGE",
+      "title": "太田基裕&高野洸、彩風咲奈&平野綾がWキャストで出演 ミュージカル『ジョン&ジェン』再演決定 - ぴあエンタメ情報",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xXzlRWm1Xek01ZVdhLS1MSi1nOHFmZHJkRGRSNFM0enI0Z2tvTFVlRHVRX2ZFVUd4T25pLUt5VzRZOHdXcDYxeHRjVXFXNXp4eXdpa0FSUkRsXy13S2Z0MldXWU5FSzNpNmtpSW9CREJadmpuSW5FeQ?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-11-16_太田基裕&高野洸、彩風咲奈&平野綾がWキャストで出演 ミュー",
+      "fetchedAt": "2026-12-01 19:27 JST"
     },
     {
       "id": "x9cpw3c40j",
@@ -10669,17 +10693,17 @@
       "fetchedAt": "2026-07-12 07:52 JST"
     }
   ],
-  "lastUpdated": "2026-11-30 12:13 JST",
+  "lastUpdated": "2026-12-01 19:27 JST",
   "source": "multi-source",
-  "totalCount": 889,
-  "newCount": 1,
+  "totalCount": 891,
+  "newCount": 2,
   "sourceCounts": {
     "公式サイト": 0,
     "Twitter(RSSHub)": 0,
     "Twitter(Nitter)": 0,
     "音楽ナタリー": 0,
     "ステージナタリー": 0,
-    "Google ニュース": 1,
+    "Google ニュース": 2,
     "PR TIMES": 0,
     "e+": 0,
     "ぴあ": 0,
