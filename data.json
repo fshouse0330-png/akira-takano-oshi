@@ -1,6 +1,42 @@
 {
   "events": [
     {
+      "id": "8hnvv41gyy",
+      "date": "2026-12-03",
+      "category": "STAGE",
+      "title": "太田基裕×高野洸インタビュー ミュージカル『ジョン＆ジェン』「2人の組み合わせによって4通りの色が生まれる」（後編） - THEATER GIRL",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1IYU9tSnZLZWdPTjNRa1FxZHl3RWJzbjBXZEEtRlc5cElNdTJSeDhjT3pLNnA3Yl9aNHpYamxHLTJyRFRCTXc?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-12-03_太田基裕×高野洸インタビュー ミュージカル『ジョン＆ジェン』",
+      "fetchedAt": "2026-12-04 06:22 JST"
+    },
+    {
+      "id": "nnr5d3phpk",
+      "date": "2026-12-03",
+      "category": "STAGE",
+      "title": "太田基裕×高野洸インタビュー！姉弟と親子の温かい愛を描く、PARCO PRODUCE 2026 ミュージカル『ジョン＆ジェン』 - 演劇メディアAudience",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPakI0R0xMQTdMS3dPSElrZGVmRVA1bE9NT0hRZGNwRDUyRzZrM2ZnT09zTUttYmdEVG9jM1pCNHM0ZGJTM3FIOW9xWFlxY0xCNlRLUF9yRzVNVlJ6Ymc?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-12-03_太田基裕×高野洸インタビュー！姉弟と親子の温かい愛を描く、P",
+      "fetchedAt": "2026-12-04 06:22 JST"
+    },
+    {
+      "id": "27u3h2qjtt",
+      "date": "2026-12-03",
+      "category": "STAGE",
+      "title": "ミュージカル「ジョン＆ジェン」ジョン役ダブルキャスト 太田基裕、高野洸 家族の変遷、25曲で表現 - 毎日新聞",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JVk55SVR0SkhndW5rbFd4aHpsQ1NsMGNGLXJMUGg5QW5LalZiWXhtRU1BTWlCdEd0dHpfN3lUTVRCRFhPelBoVFBsOHQwb1hrRUdzR19oNXVaa2Y4TTRrXzdHZ0IwbDRt?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-12-03_ミュージカル「ジョン＆ジェン」ジョン役ダブルキャスト 太田基",
+      "fetchedAt": "2026-12-04 06:22 JST"
+    },
+    {
       "id": "l2knog2dxm",
       "date": "2026-12-02",
       "category": "TV",
@@ -10837,17 +10873,17 @@
       "fetchedAt": "2026-07-12 07:52 JST"
     }
   ],
-  "lastUpdated": "2026-12-03 02:17 JST",
+  "lastUpdated": "2026-12-04 06:22 JST",
   "source": "multi-source",
-  "totalCount": 903,
-  "newCount": 12,
+  "totalCount": 906,
+  "newCount": 3,
   "sourceCounts": {
     "公式サイト": 0,
-    "Twitter(RSSHub)": 10,
+    "Twitter(RSSHub)": 0,
     "Twitter(Nitter)": 0,
     "音楽ナタリー": 0,
     "ステージナタリー": 0,
-    "Google ニュース": 2,
+    "Google ニュース": 3,
     "PR TIMES": 0,
     "e+": 0,
     "ぴあ": 0,
