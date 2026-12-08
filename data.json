@@ -1,6 +1,54 @@
 {
   "events": [
     {
+      "id": "ms9aa3rgwr",
+      "date": "2026-12-07",
+      "category": "LIVE",
+      "title": "[Twitter @akira_t_staff] ＼🎫ツアーチケット情報🎫／ AKIRA TAKANO LIVE TOUR 2027 Next Page 各プレイガイド抽選先行受付が 本日12月7日(月)より開始いたしました！ 〈受付期間〉 1...",
+      "venue": "",
+      "url": "https://x.com/akira_t_staff/status/2129870119602180144",
+      "memo": "取得元: Twitter @akira_t_staff",
+      "source": "fetched",
+      "externalId": "2026-12-07_[Twitter @akira_t_staff] ＼🎫ツアー",
+      "fetchedAt": "2026-12-08 16:27 JST"
+    },
+    {
+      "id": "5obz75w5sk",
+      "date": "2026-12-07",
+      "category": "RELEASE",
+      "title": "[Twitter @akira_t_staff] ＼掲載情報／ 2026年12月17日(木)発売📚 Sparkle別冊「Sparkle Annex vol.11」 表紙が公開されました！ パネル展の開催も決定しております！ ぜひチェックして... ＼",
+      "venue": "",
+      "url": "https://x.com/akira_t_staff/status/2129820887130251507",
+      "memo": "取得元: Twitter @akira_t_staff",
+      "source": "fetched",
+      "externalId": "2026-12-07_[Twitter @akira_t_staff] ＼掲載情報",
+      "fetchedAt": "2026-12-08 16:27 JST"
+    },
+    {
+      "id": "qecn8ojl01",
+      "date": "2026-12-07",
+      "category": "STAGE",
+      "title": "ミュージカル『ジョン＆ジェン』東京公演開幕 太田基裕＆高野洸、彩風咲奈＆平野綾からコメント到着 (クランクイン！) - Yahoo!ニュース",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSmJwenJxSThDVTZQVDN6WWtYajhjd0dfclNoTTlIOHF6YXFOamR0VnBEZU9MNW1iMkMwakdUaWd1Zlc1R2ItNmFNMUJveW0zOFY2VFJ5Yk01QVdxXzE2cUYyRlA3YzdlRWJoSHNVZWFHclVaNlRFbEZpVjRlY1Z3aGRNeE92M0I4UEFzMDRn?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-12-07_ミュージカル『ジョン＆ジェン』東京公演開幕 太田基裕＆高野洸",
+      "fetchedAt": "2026-12-08 16:27 JST"
+    },
+    {
+      "id": "cb3ql0nnj2",
+      "date": "2026-12-06",
+      "category": "LIVE",
+      "title": "[Twitter @akira_t_staff] ＼🎫ツアーチケット情報🎫／ AKIRA TAKANO LIVE TOUR 2027 Next Page オフィシャル先行受付は 本日12/6(日)23:59までとなります！ この機会に是非お申込みく.",
+      "venue": "",
+      "url": "https://x.com/akira_t_staff/status/2129433238624149891",
+      "memo": "取得元: Twitter @akira_t_staff",
+      "source": "fetched",
+      "externalId": "2026-12-06_[Twitter @akira_t_staff] ＼🎫ツアー",
+      "fetchedAt": "2026-12-08 16:27 JST"
+    },
+    {
       "id": "52trz0mwa4",
       "date": "2026-12-05",
       "category": "STAGE",
@@ -23,6 +71,18 @@
       "source": "fetched",
       "externalId": "2026-12-05_高野洸の画像・写真一覧 - クランクイン！",
       "fetchedAt": "2026-12-07 12:05 JST"
+    },
+    {
+      "id": "m3r2vywwdb",
+      "date": "2026-12-05",
+      "category": "STAGE",
+      "title": "[Twitter @akira_t_staff] ミュージカル『ジョン&ジェン』 本日、高野洸が初日を迎えました！ 2人芝居で紡ぐ濃密な家族の歴史。 心に響く感動の物語となっております。 東京は12/20(日)ま... ミュージカル『ジョン&amp;",
+      "venue": "",
+      "url": "https://x.com/akira_t_staff/status/2129119992293814504",
+      "memo": "取得元: Twitter @akira_t_staff",
+      "source": "fetched",
+      "externalId": "2026-12-05_[Twitter @akira_t_staff] ミュージカ",
+      "fetchedAt": "2026-12-08 16:27 JST"
     },
     {
       "id": "skd2x9rl5b",
@@ -107,6 +167,18 @@
       "source": "fetched",
       "externalId": "2026-12-04_高野洸の画像・写真一覧 - クランクイン！",
       "fetchedAt": "2026-12-05 12:27 JST"
+    },
+    {
+      "id": "bfpcgry7qg",
+      "date": "2026-12-04",
+      "category": "RELEASE",
+      "title": "高野洸＆岡宮来夢がユニット結成 「天王寺ミオ」30周年記念曲リリース - 山陽新聞",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHZjVlU0tTcWt5MnpIOVNtZER3MmFqcGV4QU45eUhYMDhHanNndmlHV1AtN3I0TjhHX29rd3k2Q2FQUERoaFhZWU44WUFjMmc0bVdaLWpxeW9yMEpZRHZWcTJPNEk0Y3c?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-12-04_高野洸＆岡宮来夢がユニット結成 「天王寺ミオ」30周年記念曲",
+      "fetchedAt": "2026-12-08 16:27 JST"
     },
     {
       "id": "8hnvv41gyy",
@@ -347,6 +419,18 @@
       "source": "fetched",
       "externalId": "2026-11-28_太田基裕＆高野洸、舞台上に登場するのは2人だけWキャストで臨",
       "fetchedAt": "2026-12-05 12:27 JST"
+    },
+    {
+      "id": "6qa76obcs5",
+      "date": "2026-11-27",
+      "category": "STAGE",
+      "title": "太田基裕＆高野洸、舞台上に登場するのは2人だけ Wキャストで臨む濃密ミュージカルで互いから刺激 - au Webポータル",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52bkM3NXJVYkVUVGoyOFBQaDllaV9NUXBVN19UU0NVaDRuTHZHVEVKYlZ2bUJMa0xnOEF0ZnUtMXZzSm9PeGkwTlRhT2hVYjRPbEkzRWpBUTZET05iamhNYWxjdEMtdVRsWGJ1cWF3?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-11-27_太田基裕＆高野洸、舞台上に登場するのは2人だけ Wキャストで",
+      "fetchedAt": "2026-12-08 16:27 JST"
     },
     {
       "id": "celndbgs5q",
@@ -11101,17 +11185,17 @@
       "fetchedAt": "2026-07-12 07:52 JST"
     }
   ],
-  "lastUpdated": "2026-12-07 12:05 JST",
+  "lastUpdated": "2026-12-08 16:27 JST",
   "source": "multi-source",
-  "totalCount": 925,
-  "newCount": 3,
+  "totalCount": 932,
+  "newCount": 9,
   "sourceCounts": {
     "公式サイト": 0,
-    "Twitter(RSSHub)": 0,
+    "Twitter(RSSHub)": 4,
     "Twitter(Nitter)": 0,
     "音楽ナタリー": 0,
     "ステージナタリー": 0,
-    "Google ニュース": 3,
+    "Google ニュース": 5,
     "PR TIMES": 0,
     "e+": 0,
     "ぴあ": 0,
