@@ -1,6 +1,18 @@
 {
   "events": [
     {
+      "id": "vtlpmlvbe4",
+      "date": "2026-12-08",
+      "category": "STAGE",
+      "title": "（写真）太田基裕＆高野洸、舞台上に登場するのは2人だけ Wキャストで臨む濃密ミュージカルで互いから刺激 - クランクイン！",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81WlQ1THVvRjNXSzNnY3R3aDJweWNhQ05nbGlDQy1fTkROcTFwLXdEMV9VcGxWSjhlNEVScmVNWS1ROXRaaWJqNm53eEtncVJtVFYxWGdxOFdfdE1yZk5jQ0pnbkJLcVk?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-12-08_（写真）太田基裕＆高野洸、舞台上に登場するのは2人だけ Wキ",
+      "fetchedAt": "2026-12-09 15:30 JST"
+    },
+    {
       "id": "ms9aa3rgwr",
       "date": "2026-12-07",
       "category": "LIVE",
@@ -179,6 +191,18 @@
       "source": "fetched",
       "externalId": "2026-12-04_高野洸＆岡宮来夢がユニット結成 「天王寺ミオ」30周年記念曲",
       "fetchedAt": "2026-12-08 16:27 JST"
+    },
+    {
+      "id": "u5sy5ib8ps",
+      "date": "2026-12-04",
+      "category": "STAGE",
+      "title": "太田基裕＆高野洸、彩風咲奈＆平野綾が出演　ミュージカル『ジョン＆ジェン』東京公演が開幕　 - エンタメ特化型情報メディア スパイス",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSQ0tFeVJaYUFzbmwtd3NzbHhpckw3WFlrYnBtY1Jkc1YxMFpkdG1kTFhONGcwazY5eExFWG1QZHk4YWZTc3JZVWZaQ3FlZkXSAVRBVV95cUxQbkhUWWZpOElJQlV1U2JHUmFTc3hHV3VoVUtzTGRFQVpHTEdwZ3JnNWtVVTJXOEhUQTlCeFBSaVFUb2tmQWNZNXU4NlkxRjlUZ1BKYzI?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-12-04_太田基裕＆高野洸、彩風咲奈＆平野綾が出演　ミュージカル『ジョ",
+      "fetchedAt": "2026-12-09 15:30 JST"
     },
     {
       "id": "8hnvv41gyy",
@@ -11185,17 +11209,17 @@
       "fetchedAt": "2026-07-12 07:52 JST"
     }
   ],
-  "lastUpdated": "2026-12-08 16:27 JST",
+  "lastUpdated": "2026-12-09 15:30 JST",
   "source": "multi-source",
-  "totalCount": 932,
-  "newCount": 9,
+  "totalCount": 934,
+  "newCount": 2,
   "sourceCounts": {
     "公式サイト": 0,
-    "Twitter(RSSHub)": 4,
+    "Twitter(RSSHub)": 0,
     "Twitter(Nitter)": 0,
     "音楽ナタリー": 0,
     "ステージナタリー": 0,
-    "Google ニュース": 5,
+    "Google ニュース": 2,
     "PR TIMES": 0,
     "e+": 0,
     "ぴあ": 0,
