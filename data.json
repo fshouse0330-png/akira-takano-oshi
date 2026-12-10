@@ -61,6 +61,30 @@
       "fetchedAt": "2026-12-08 16:27 JST"
     },
     {
+      "id": "ztd0yivci2",
+      "date": "2026-12-06",
+      "category": "OTHER",
+      "title": "Dream5の大原優乃、高野洸、日比美思ビジュアルに反響「青春が戻ってきた」「エモすぎて涙が出た」 - 山陽新聞",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yaV9ka0Q1NG1ZeGg1eEJjVV9sWFNtcHFFTmVxMHB1QUVGNkJTRjNjdFFRVHFKNDFUY3NYUnNrd05QNzNLTjRwTG00QjZtTS1Dd0hQTnAwVGFIcWNrZDl3OUVnZktUU2M?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-12-06_Dream5の大原優乃、高野洸、日比美思ビジュアルに反響「青",
+      "fetchedAt": "2026-12-10 19:13 JST"
+    },
+    {
+      "id": "ra3bzofyx1",
+      "date": "2026-12-06",
+      "category": "OTHER",
+      "title": "高野洸の画像・写真一覧 - クランクイン！",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNNjdQT2UzWE8xVWd2QmZPU3RGTjc1c3o0Ym9nWkg3eC1WVDlVdFBrT1NidmE5UXNTQmQ1bW1tNkI5Q3NVN0pRbXZqczkxRHdWdG9zaFFYM1doY1M0?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-12-06_高野洸の画像・写真一覧 - クランクイン！",
+      "fetchedAt": "2026-12-10 19:13 JST"
+    },
+    {
       "id": "52trz0mwa4",
       "date": "2026-12-05",
       "category": "STAGE",
@@ -4297,6 +4321,18 @@
       "fetchedAt": "2026-10-01 10:08 JST"
     },
     {
+      "id": "rh8pbh69kr",
+      "date": "2026-06-30",
+      "category": "STAGE",
+      "title": "舞台『キングダムII』博多座でまもなく開幕。三浦宏規&高野洸が語る王騎将軍との名シーン - ぴあエンタメ情報",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfQXNDTEtiRWQyd0g1SmRTNXJRZW9paDM2bDdUeW5CVXZqQ0VqVEh1b0FRQ1dtb0k3T2RfS1owcTNtLVVQMWpiZUtnT201bjdJOXd6RU5Ka3NFUkZfRW56YUxTeXBpSG1kRml1NzkwT3J0UjVrOXNRWg?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-06-30_舞台『キングダムII』博多座でまもなく開幕。三浦宏規&高野洸",
+      "fetchedAt": "2026-12-10 19:13 JST"
+    },
+    {
       "id": "xi6ags02i4",
       "date": "2026-06-29",
       "category": "STAGE",
@@ -6239,6 +6275,18 @@
       "source": "fetched",
       "externalId": "2026-03-06_📎 高野洸、Aice名義でTwitchにてゲーム配信スタート",
       "fetchedAt": "2026-06-10 20:48 JST"
+    },
+    {
+      "id": "v5dcsl1hfi",
+      "date": "2026-03-06",
+      "category": "OTHER",
+      "title": "高野洸、Aice名義でTwitchにてゲーム配信スタート！ - 日刊エンタメクリップ",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QeGNYaVBKcmlCOWZrMWNRTDFzZ3VJSjhiSXJOdk5lb1MwSlc1Yk5DeENyYjZwcWFhbVA4UGsxa1BGUzRoMk1vRFVYZw?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-03-06_高野洸、Aice名義でTwitchにてゲーム配信スタート！",
+      "fetchedAt": "2026-12-10 19:13 JST"
     },
     {
       "id": "g2ldq7wq8w",
@@ -11209,17 +11257,17 @@
       "fetchedAt": "2026-07-12 07:52 JST"
     }
   ],
-  "lastUpdated": "2026-12-09 15:30 JST",
+  "lastUpdated": "2026-12-10 19:13 JST",
   "source": "multi-source",
-  "totalCount": 934,
-  "newCount": 2,
+  "totalCount": 938,
+  "newCount": 4,
   "sourceCounts": {
     "公式サイト": 0,
     "Twitter(RSSHub)": 0,
     "Twitter(Nitter)": 0,
     "音楽ナタリー": 0,
     "ステージナタリー": 0,
-    "Google ニュース": 2,
+    "Google ニュース": 4,
     "PR TIMES": 0,
     "e+": 0,
     "ぴあ": 0,
