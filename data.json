@@ -1,6 +1,18 @@
 {
   "events": [
     {
+      "id": "94evsq8zul",
+      "date": "2026-12-11",
+      "category": "STAGE",
+      "title": "ミュージカル『ジョン＆ジェン』 太田基裕と高野洸、彩風咲奈と平野綾の実力派が Wキャストで出演！ - ぴあ関西版WEB",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyb3B1R3J1S2pHR3VkMG1TWDJtT19YLTVCRzl3YmdNalUweDJvRkFlSlZhNXg0WEdGVTVOVzJVOHktb2kzNjhNV2V3OTlyRG9rOTNmcVVPTnV1cE9aUTJCMk9kRGNnc1BfUDVJ?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-12-11_ミュージカル『ジョン＆ジェン』 太田基裕と高野洸、彩風咲奈と",
+      "fetchedAt": "2026-12-11 20:25 JST"
+    },
+    {
       "id": "vtlpmlvbe4",
       "date": "2026-12-08",
       "category": "STAGE",
@@ -229,6 +241,18 @@
       "fetchedAt": "2026-12-09 15:30 JST"
     },
     {
+      "id": "nbhk6yv56w",
+      "date": "2026-12-04",
+      "category": "STAGE",
+      "title": "太田基裕&高野洸がWキャスト! 家族愛に包まれるハートフルなミュージカル『ジョン&ジェン』 - ぴあエンタメ情報",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EVzdYSS1raFZLQlJBZjNhMm4waUNfWUdRN1c3a0dhMjB2alFoVGdyWWJvcTlkVG9BREh1cWlQRXRDX0NKUm9ESjl0NVZyV2w4bE9pdDFEZ1JsQXczbmpzZUl1UFppRVd1ZXA5cWRWaVJhMWhOSkJuRw?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-12-04_太田基裕&高野洸がWキャスト! 家族愛に包まれるハートフルな",
+      "fetchedAt": "2026-12-11 20:25 JST"
+    },
+    {
       "id": "8hnvv41gyy",
       "date": "2026-12-03",
       "category": "STAGE",
@@ -287,6 +311,18 @@
       "source": "fetched",
       "externalId": "2026-12-03_高野洸の関連画像 - 推し楽",
       "fetchedAt": "2026-12-05 12:27 JST"
+    },
+    {
+      "id": "1oj7xgmb44",
+      "date": "2026-12-03",
+      "category": "RELEASE",
+      "title": "高野洸＆岡宮来夢がユニット結成 「天王寺ミオ」30周年記念曲リリース - 山陽新聞",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHZjVlU0tTcWt5MnpIOVNtZER3MmFqcGV4QU45eUhYMDhHanNndmlHV1AtN3I0TjhHX29rd3k2Q2FQUERoaFhZWU44WUFjMmc0bVdaLWpxeW9yMEpZRHZWcTJPNEk0Y3c?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-12-03_高野洸＆岡宮来夢がユニット結成 「天王寺ミオ」30周年記念曲",
+      "fetchedAt": "2026-12-11 20:25 JST"
     },
     {
       "id": "l2knog2dxm",
@@ -11257,17 +11293,17 @@
       "fetchedAt": "2026-07-12 07:52 JST"
     }
   ],
-  "lastUpdated": "2026-12-10 19:13 JST",
+  "lastUpdated": "2026-12-11 20:25 JST",
   "source": "multi-source",
-  "totalCount": 938,
-  "newCount": 4,
+  "totalCount": 941,
+  "newCount": 3,
   "sourceCounts": {
     "公式サイト": 0,
     "Twitter(RSSHub)": 0,
     "Twitter(Nitter)": 0,
     "音楽ナタリー": 0,
     "ステージナタリー": 0,
-    "Google ニュース": 4,
+    "Google ニュース": 3,
     "PR TIMES": 0,
     "e+": 0,
     "ぴあ": 0,
