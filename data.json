@@ -1,6 +1,18 @@
 {
   "events": [
     {
+      "id": "b27zfmovav",
+      "date": "2026-12-12",
+      "category": "OTHER",
+      "title": "（写真）太田基裕と高野洸、 彩風咲奈と平野綾がWキャストで姉弟と親子に！『ジョン＆ジェン』稽古場映像到着 - クランクイン！",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSZzVvMGZiN3hkTE02UGMyem5ENUdfSG0zWk5WMkh2QVBZNmtWUk9rYnJsY2JfV04ycVVvNFJoVVlZUUI0M1pNUTRhNUN3cmV2UFlVd0xKVUhJQkFWMVVlbUdDeXBHTEhkS0l0NDdCS3Q?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-12-12_（写真）太田基裕と高野洸、 彩風咲奈と平野綾がWキャストで姉",
+      "fetchedAt": "2026-12-13 18:28 JST"
+    },
+    {
       "id": "94evsq8zul",
       "date": "2026-12-11",
       "category": "STAGE",
@@ -9733,6 +9745,18 @@
       "fetchedAt": "2026-12-05 12:27 JST"
     },
     {
+      "id": "2k0m5njh9p",
+      "date": "2022-08-01",
+      "category": "RELEASE",
+      "title": "高野洸\"初\"の【高野洸 DIGITAL ART】発売決定！！！ - 日刊エンタメクリップ",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RMHpxUmpNU1NJVXI1R2pMU2dfellKTUhJMjB5VVJFcHRfTlA0UnA2VnJOZ3dydmc0M00yUVNvOUpseXhaS1dhaGptUQ?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2022-08-01_高野洸\"初\"の【高野洸 DIGITAL ART】発売決定！！",
+      "fetchedAt": "2026-12-13 18:28 JST"
+    },
+    {
       "id": "m97t8p6dwz",
       "date": "2022-07-28",
       "category": "LIVE",
@@ -11041,6 +11065,18 @@
       "fetchedAt": "2026-07-16 07:59 JST"
     },
     {
+      "id": "fngmtz0bb2",
+      "date": "2017-12-13",
+      "category": "OTHER",
+      "title": "高野洸（Dream5） - ナタリー",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRaExuTjN3aFdqbXZadWZnQldJZW5OamJIT2dnbVR2VUFqZ2N3VUlINTRyS2pwc2p6WENsX1gyLURTdG5QM0lDTmYxQzJ3MXltS3VLUjRlUE5HSkJfTTJObA?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2017-12-13_高野洸（Dream5） - ナタリー",
+      "fetchedAt": "2026-12-13 18:28 JST"
+    },
+    {
       "id": "nx27qshiw7",
       "date": "2017-12-05",
       "category": "OTHER",
@@ -11305,17 +11341,17 @@
       "fetchedAt": "2026-07-12 07:52 JST"
     }
   ],
-  "lastUpdated": "2026-12-12 20:44 JST",
+  "lastUpdated": "2026-12-13 18:28 JST",
   "source": "multi-source",
-  "totalCount": 942,
-  "newCount": 1,
+  "totalCount": 945,
+  "newCount": 3,
   "sourceCounts": {
     "公式サイト": 0,
     "Twitter(RSSHub)": 0,
     "Twitter(Nitter)": 0,
     "音楽ナタリー": 0,
     "ステージナタリー": 0,
-    "Google ニュース": 1,
+    "Google ニュース": 3,
     "PR TIMES": 0,
     "e+": 0,
     "ぴあ": 0,
