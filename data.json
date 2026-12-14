@@ -1,6 +1,18 @@
 {
   "events": [
     {
+      "id": "r1rje5ns8p",
+      "date": "2026-12-14",
+      "category": "TV",
+      "title": "【濱正悟】主演「ACTORS STAND vol.2」第1弾 短編映画「しろくま」上映イベントに感謝「たくさんのお客さんにお越しいただいて…」 本作出演の高野洸・日比美思・石川愛大・藤田蒼果も登壇しトークショーも実施！ | ニュース | エイベックス・ポータル - エイベックス・ポータル",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1TTFhaS3hQZHVfSUdNdEtfRk9MNzdveWdUS2VsQUxRME5JRVZkRDgxRDNJczVXSWRTcXIwTldNOXdiS2VPTHc?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-12-14_【濱正悟】主演「ACTORS STAND vol.2」第1弾",
+      "fetchedAt": "2026-12-14 18:53 JST"
+    },
+    {
       "id": "b27zfmovav",
       "date": "2026-12-12",
       "category": "OTHER",
@@ -143,6 +155,18 @@
       "source": "fetched",
       "externalId": "2026-12-05_[Twitter @akira_t_staff] ミュージカ",
       "fetchedAt": "2026-12-08 16:27 JST"
+    },
+    {
+      "id": "o7byf2tpjk",
+      "date": "2026-12-05",
+      "category": "OTHER",
+      "title": "Dream5の大原優乃、高野洸、日比美思ビジュアルに反響「青春が戻ってきた」「エモすぎて涙が出た」 - 山陽新聞",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yaV9ka0Q1NG1ZeGg1eEJjVV9sWFNtcHFFTmVxMHB1QUVGNkJTRjNjdFFRVHFKNDFUY3NYUnNrd05QNzNLTjRwTG00QjZtTS1Dd0hQTnAwVGFIcWNrZDl3OUVnZktUU2M?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-12-05_Dream5の大原優乃、高野洸、日比美思ビジュアルに反響「青",
+      "fetchedAt": "2026-12-14 18:53 JST"
     },
     {
       "id": "skd2x9rl5b",
@@ -9673,6 +9697,18 @@
       "fetchedAt": "2026-08-06 08:02 JST"
     },
     {
+      "id": "er89a3z243",
+      "date": "2022-08-28",
+      "category": "OTHER",
+      "title": "高野洸 - ナタリー",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yYnJHRkd2NEU1OHhUamNiSWg4azBTR3ctWnVVM1pDR0liU2xHR3ZfUGdzaVdaRXBsNGFHWTVIYUtaQ0FJc3JIU19yM3U5UWJHM1NBLV9oTENhX1k1WjhrelNB?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2022-08-28_高野洸 - ナタリー",
+      "fetchedAt": "2026-12-14 18:53 JST"
+    },
+    {
       "id": "rvmq3b8lum",
       "date": "2022-08-26",
       "category": "OTHER",
@@ -11341,9 +11377,9 @@
       "fetchedAt": "2026-07-12 07:52 JST"
     }
   ],
-  "lastUpdated": "2026-12-13 18:28 JST",
+  "lastUpdated": "2026-12-14 18:53 JST",
   "source": "multi-source",
-  "totalCount": 945,
+  "totalCount": 948,
   "newCount": 3,
   "sourceCounts": {
     "公式サイト": 0,
