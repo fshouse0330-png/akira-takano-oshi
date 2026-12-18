@@ -1,6 +1,18 @@
 {
   "events": [
     {
+      "id": "px80dk9665",
+      "date": "2026-12-17",
+      "category": "OTHER",
+      "title": "高野洸プロデュース『ACTORS☆LEAGUE in Games 2026』開催 俳優16名がゲームキャラとして登場 - ぴあエンタメ情報",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5OcUZYY2RiZUhkaVR6YjhZa2dRT1JTenFYLVBXYnNZaHlRNVNyOW9acDJqVGNKRklLdHdsRmxyRVNqanFDT2dwc3pPYmllRWxoRlRJV2ZZLVQ0Z0ttbm5UbUFCY0lsQk1VY3FXMVk5Yy0yN2lqclZVdg?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-12-17_高野洸プロデュース『ACTORS☆LEAGUE in Gam",
+      "fetchedAt": "2026-12-18 10:17 JST"
+    },
+    {
       "id": "u21b3b34hd",
       "date": "2026-12-16",
       "category": "OTHER",
@@ -11461,17 +11473,17 @@
       "fetchedAt": "2026-07-12 07:52 JST"
     }
   ],
-  "lastUpdated": "2026-12-17 11:05 JST",
+  "lastUpdated": "2026-12-18 10:17 JST",
   "source": "multi-source",
-  "totalCount": 955,
-  "newCount": 0,
+  "totalCount": 956,
+  "newCount": 1,
   "sourceCounts": {
     "公式サイト": 0,
     "Twitter(RSSHub)": 0,
     "Twitter(Nitter)": 0,
     "音楽ナタリー": 0,
     "ステージナタリー": 0,
-    "Google ニュース": 0,
+    "Google ニュース": 1,
     "PR TIMES": 0,
     "e+": 0,
     "ぴあ": 0,
