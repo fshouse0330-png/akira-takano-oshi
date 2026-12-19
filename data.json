@@ -421,6 +421,18 @@
       "fetchedAt": "2026-12-16 00:56 JST"
     },
     {
+      "id": "1dz674qw0s",
+      "date": "2026-12-03",
+      "category": "STAGE",
+      "title": "ミュージカル「ジョン&ジェン」に太田基裕・高野洸・彩風咲奈・平野綾、4通りのペアで上演 - ぴあエンタメ情報",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43azZieWt2OEJYM00zLXdvMngyNkowR1ZZUXVkQ29WSkJUbEc0VGJsaFJkYUN3bDNGQmNiOXE0bWVqS1pueWk2RVBiTXhjaVZwUmRkVTlBbFVwR1d5bE45ZkxHUGZ0d1NEblNWd045c01iSExUQnZCZg?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-12-03_ミュージカル「ジョン&ジェン」に太田基裕・高野洸・彩風咲奈・",
+      "fetchedAt": "2026-12-19 10:03 JST"
+    },
+    {
       "id": "l2knog2dxm",
       "date": "2026-12-02",
       "category": "TV",
@@ -659,6 +671,18 @@
       "source": "fetched",
       "externalId": "2026-11-25_太田基裕と高野洸、 彩風咲奈と平野綾がWキャストで姉弟と親子",
       "fetchedAt": "2026-11-26 13:00 JST"
+    },
+    {
+      "id": "1a1jr5ylp9",
+      "date": "2026-11-25",
+      "category": "OTHER",
+      "title": "（写真）太田基裕と高野洸、 彩風咲奈と平野綾がWキャストで姉弟と親子に！『ジョン＆ジェン』稽古場映像到着 - クランクイン！",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KRTZCSFhMZklLbXVxY2RoQmlSUTVpTFlZSUg2QjRWNERzR0ZkNDE5SXl4TWJUWHptRjhCOHdtQy16a0RFX0FrQ0NRdl9xUzBuX1hWTnY1LU4xV25FY1NtcVdQRQ?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-11-25_（写真）太田基裕と高野洸、 彩風咲奈と平野綾がWキャストで姉",
+      "fetchedAt": "2026-12-19 10:03 JST"
     },
     {
       "id": "65ntddhxy9",
@@ -10117,6 +10141,18 @@
       "fetchedAt": "2026-08-06 08:02 JST"
     },
     {
+      "id": "3ihn1zv8k5",
+      "date": "2022-03-29",
+      "category": "OTHER",
+      "title": "（写真）吉川愛主演『明日カノ』実写ドラマに楽駆、井上想良、ゆうたろう、福山翔大、藤原樹、高野洸 - クランクイン！",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MUENJZGFfNnJEdDVSSC1UakdUSHJTdkZucERsS19kVUlqUUZ3Wkh6RzBRWUIzMlR3SFFHRVV3UDI4Q012aFBNTC02TUZBRU0tT2JhOVNtMUNXUQ?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2022-03-29_（写真）吉川愛主演『明日カノ』実写ドラマに楽駆、井上想良、ゆ",
+      "fetchedAt": "2026-12-19 10:03 JST"
+    },
+    {
       "id": "x678gswr1k",
       "date": "2022-03-10",
       "category": "OTHER",
@@ -11473,17 +11509,17 @@
       "fetchedAt": "2026-07-12 07:52 JST"
     }
   ],
-  "lastUpdated": "2026-12-18 10:17 JST",
+  "lastUpdated": "2026-12-19 10:03 JST",
   "source": "multi-source",
-  "totalCount": 956,
-  "newCount": 1,
+  "totalCount": 959,
+  "newCount": 3,
   "sourceCounts": {
     "公式サイト": 0,
     "Twitter(RSSHub)": 0,
     "Twitter(Nitter)": 0,
     "音楽ナタリー": 0,
     "ステージナタリー": 0,
-    "Google ニュース": 1,
+    "Google ニュース": 3,
     "PR TIMES": 0,
     "e+": 0,
     "ぴあ": 0,
