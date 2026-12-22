@@ -1,6 +1,18 @@
 {
   "events": [
     {
+      "id": "agb4m3d76o",
+      "date": "2026-12-21",
+      "category": "OTHER",
+      "title": "高野洸の画像・写真一覧 - クランクイン！",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PM3F6X2c0cjF0N0ZRRDZXa3luQi15ckc5amlfVDg5RzJ4c1FmZk9heWJKYXVwTVpCOFZSU2dYUlFYTmNpM1lmMGJKQlF1c3kxazNiOHppV2FseDBv?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-12-21_高野洸の画像・写真一覧 - クランクイン！",
+      "fetchedAt": "2026-12-22 12:06 JST"
+    },
+    {
       "id": "l7j5xahktl",
       "date": "2026-12-20",
       "category": "STAGE",
@@ -9085,6 +9097,18 @@
       "fetchedAt": "2026-10-08 10:36 JST"
     },
     {
+      "id": "3fwcp3yfwq",
+      "date": "2023-12-27",
+      "category": "OTHER",
+      "title": "高野洸 “アーティストから届く年賀状”企画に参加！ - DISK GARAGE （ディスクガレージ）",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SWEdZcUQ3TGdwZjBjVXFQbkJkZ2pxVno4UDdwNV9zbWFEZjR4cDlXeEZlWXozUWp3eU1pODVHeVQzRjhFT2F5LXFBOC1IUXNWMHdSQnhBWmRNcTRrMlE?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2023-12-27_高野洸 “アーティストから届く年賀状”企画に参加！ - DI",
+      "fetchedAt": "2026-12-22 12:06 JST"
+    },
+    {
       "id": "08glt1erqv",
       "date": "2023-12-20",
       "category": "OTHER",
@@ -9791,6 +9815,18 @@
       "source": "fetched",
       "externalId": "2023-01-25_（写真）萩原利久×八木勇征『美しい彼』シーズン2、高野洸、仁",
       "fetchedAt": "2026-10-29 10:38 JST"
+    },
+    {
+      "id": "j6zv5p39i4",
+      "date": "2023-01-25",
+      "category": "OTHER",
+      "title": "（写真 1/5）萩原利久×八木勇征『美しい彼』シーズン2、高野洸、仁村紗和ら追加キャスト解禁 - ドラマ - ニュース - クランクイン！",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42RUxtT0ZicFlidkVJaVRGR2JmclVVdVdyWmZSZ1hVUjQtQV9hb1Y2LUZmWS1pQ3J2c3lOdmZpblpjWTlmR19KbXRFMzJ3dmRobEt3bTVKaw?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2023-01-25_（写真 1/5）萩原利久×八木勇征『美しい彼』シーズン2、高",
+      "fetchedAt": "2026-12-22 12:06 JST"
     },
     {
       "id": "ahrm0k2xwi",
@@ -11605,9 +11641,9 @@
       "fetchedAt": "2026-07-12 07:52 JST"
     }
   ],
-  "lastUpdated": "2026-12-21 09:58 JST",
+  "lastUpdated": "2026-12-22 12:06 JST",
   "source": "multi-source",
-  "totalCount": 967,
+  "totalCount": 970,
   "newCount": 3,
   "sourceCounts": {
     "公式サイト": 0,
