@@ -1,6 +1,30 @@
 {
   "events": [
     {
+      "id": "cuprlk85e9",
+      "date": "2026-12-24",
+      "category": "OTHER",
+      "title": "【エンタなうⅡ】二人芝居の濃密さ…太田基裕・高野洸×彩風咲奈・平野綾『ジョン＆ジェン』 - zakⅡ",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5maUNfM0diR0JNQjZjZUdoNmx2VmtXbzhSSXUwbXUzZFJBX19yUU90bmFHb242Q3RmdjdSODUxQ2JHZXJkYmZvZmc5cXl4Q0dMZWZoSXZxZnVRT0h1OHZaVjk5MERrX3pXbXNHZ3dDWjZycUxhZWhPVNIBjAFBVV95cUxQVzliTDZHVHk2d2VJdDkzZWhIYzZ4TlhiZGdaNFJXb05YRGxFQl9xeTBBTUk1b3VSd0I1U3RUbUU2SkhPY1Fha2NfR0JLejkwbkVqekRMcGZvRjZuRDBYeTBKOC1RMjlfeUZPZ2F5b1RtVVF2S1FRN0JRRFd1a2hGUHh2ZkpocDBqY21kUw?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-12-24_【エンタなうⅡ】二人芝居の濃密さ…太田基裕・高野洸×彩風咲奈",
+      "fetchedAt": "2026-12-25 11:14 JST"
+    },
+    {
+      "id": "we3gq71613",
+      "date": "2026-12-23",
+      "category": "STAGE",
+      "title": "太田基裕＆高野洸、舞台上に登場するのは2人だけ　Wキャストで臨む濃密ミュージカルで互いから刺激 - ｄメニューニュース",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR2pyTVotU1Q5c3RhaUduOEdJM1JuYUl4U3J6YjhicVdaVmJwOUZHOWFkSGZVN18wVXBIZThJOTZnQ2VsMTlUd19lVVZLamZiMFpaNWpqbVBQelNjZlZfUWlFQTlZWERZU1VfZ3JUa084SVBWajBaZktJVzc2Qy1zeVpaUHM1dGw4bUVPd0xB0gGKAUFVX3lxTE5FOU9RVUVwaDEtSFNCTm1DUGFDOTdmRlkyenJTc0xDdjMtS1NHREV5bk5sOUVDS2h4THJDdkdiT29uUmRFOVEyZnhPZGNqMzlUVjNGQzZXdFZTb3hZbFd0V3BBZU9ScXBmZjNmRFNicGx3TTZneEVsMVhrTVBLZmhYc0lwV3d1V25mdw?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2026-12-23_太田基裕＆高野洸、舞台上に登場するのは2人だけ　Wキャストで",
+      "fetchedAt": "2026-12-25 11:14 JST"
+    },
+    {
       "id": "agb4m3d76o",
       "date": "2026-12-21",
       "category": "OTHER",
@@ -11677,9 +11701,9 @@
       "fetchedAt": "2026-07-12 07:52 JST"
     }
   ],
-  "lastUpdated": "2026-12-24 11:17 JST",
+  "lastUpdated": "2026-12-25 11:14 JST",
   "source": "multi-source",
-  "totalCount": 973,
+  "totalCount": 975,
   "newCount": 2,
   "sourceCounts": {
     "公式サイト": 0,
