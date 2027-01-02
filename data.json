@@ -1,6 +1,18 @@
 {
   "events": [
     {
+      "id": "57223eb6m7",
+      "date": "2027-01-02",
+      "category": "OTHER",
+      "title": "高野洸の関連画像 - 推し楽",
+      "venue": "",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SUlptV0xuMnIxU3RUOHpROEJReFp1RDRTMS1nWHRURU00ZVZ2OWw0SlYwM2trQWQzM0wxMFllWVdSNWVnYWNGcU53MmdQZlVCZDRVNnZXN1gyUEh6cjFfbm95S2UxZ0NR?oc=5",
+      "memo": "取得元: Google ニュース",
+      "source": "fetched",
+      "externalId": "2027-01-02_高野洸の関連画像 - 推し楽",
+      "fetchedAt": "2027-01-02 11:28 JST"
+    },
+    {
       "id": "jnfd7njcts",
       "date": "2027-01-01",
       "category": "EVENT",
@@ -11845,9 +11857,9 @@
       "fetchedAt": "2026-07-12 07:52 JST"
     }
   ],
-  "lastUpdated": "2027-01-01 11:31 JST",
+  "lastUpdated": "2027-01-02 11:28 JST",
   "source": "multi-source",
-  "totalCount": 987,
+  "totalCount": 988,
   "newCount": 1,
   "sourceCounts": {
     "公式サイト": 0,
